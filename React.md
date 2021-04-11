@@ -33,9 +33,9 @@
 ## Redux
 1. Redux vs Flux?
 1. What are the three core principles of redux?
-What are actions in redux?
-what is redux saga?
-What is the difference between mapstatetoprops() and mapdispatchtoprops()?
-Can we maintain a separate state if we are using redux store?
-Why are Redux state functions called reducers?
-How to access redux store outside a react component?
+1. What are actions in redux?
+1. what is redux saga?
+1. What is the difference between mapstatetoprops() and mapdispatchtoprops()?
+1. Can we maintain a separate state if we are using redux store?
+1. Why are Redux state functions called reducers?
+1. How to access redux store outside a react component?
